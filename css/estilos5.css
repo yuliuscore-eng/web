@@ -1,0 +1,223 @@
+/* Estilos Globales y de Cuerpo */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: black; 
+    /* Cambios para centrar el formulario directamente en la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ocupa toda la altura visible */
+    margin: 0;
+    padding: 20px 0; /* Pequeño padding vertical para evitar que el formulario toque los bordes */
+    box-sizing: border-box;
+    flex-direction: column; 
+}
+
+/* * --- SECCIÓN DEL ENCABEZADO ELIMINADA ---
+ * Se han quitado todos los estilos para:
+ * header, nav, nav > a, .textos-header, .textos-header h1, .textos-header h2, .wave
+ */
+
+
+/* --- Estilos para el Formulario (Container y Campos) --- */
+.container {
+    background-color: #fff;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; 
+    box-sizing: border-box;
+    position: relative; 
+    z-index: 10;
+    /* ELIMINADO: margin-top: 600px; */
+    margin-top: 0; 
+}
+
+/* Encabezado del formulario (título y subtítulo) */
+.header h2 {
+    font-size: 30px;
+    color: #1c1e21;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #606770;
+    font-size: 15px;
+    border-bottom: 1px solid #dadde1;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para los campos de entrada */
+.form-register input[type="text"],
+.form-register input[type="email"],
+.form-register input[type="password"] {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.form-register input:focus {
+    outline: none;
+    border-color: #1877f2;
+    box-shadow: 0 0 0 1px #1877f2;
+}
+
+/* Agrupación de nombre y apellido */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+}
+
+/* Etiquetas de información para fecha y género */
+.label-info {
+    display: block;
+    color: #606770;
+    font-size: 12px;
+    margin: 10px 0 5px 0;
+}
+
+/* Selects de fecha de nacimiento */
+.select-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.select-group select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #1c1e21;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* Grupo de radios para el género */
+.radio-group {
+    display: flex;
+    gap: 10px;
+}
+
+.radio-group label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 15px;
+    color: #1c1e21;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    margin-left: 5px;
+    transform: scale(1.2);
+}
+
+/* Términos y condiciones */
+.terms {
+    color: #777;
+    font-size: 12px;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.terms a {
+    color: #1877f2;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de registro */
+#btn-registro {
+    background-color: #00a400;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#btn-registro:hover {
+    background-color: #008f00;
+}
+
+/* Mensaje de validación (usado por JS) */
+.mensaje-oculto {
+    display: none; 
+}
+
+.mensaje-visible {
+    display: block;
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #cc0000;
+    border-radius: 4px;
+    background-color: #ffe6e6; 
+}
+
+/* --- Estilos para el Pie de Página (Footer) --- */
+
+footer {
+    background: black; /* Color de fondo oscuro para el footer */
+    padding: 60px 0 30px 0;
+    margin-top: 50px; /* Separación del formulario */
+    width: 100%;
+    overflow: hidden;
+}
+
+.contenedor-footer {
+    display: flex;
+    width: 90%;
+    justify-content: space-evenly;
+    margin: auto;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #ccc;
+}
+
+.content-foo {
+    text-align: center;
+}
+
+.content-foo h4 {
+    color: #fff;
+    border-bottom: 3px solid #1877f2;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.content-foo p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.titulo-final {
+    text-align: center;
+    font-size: 24px;
+    margin: 20px 0 0 0;
+    color: #fff;
+}

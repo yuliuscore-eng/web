@@ -1,0 +1,428 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'open sans';
+    background-color: rgb(0, 0, 0);
+}
+
+.contenedor {
+    padding: 60px 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.titulo {
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+/* Header */
+
+header {
+    width: 100%;
+    height: 600px;
+    background-image: url(../img/portada4.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+nav {
+    text-align: right;
+    padding: 30px 50px 0 0;
+}
+
+nav>a {
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+nav>a:hover {
+    text-decoration: underline;
+}
+
+header .textos-header {
+    display: flex;
+    height: 430px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.textos-header h1 {
+    font-size: 50px;
+    color: rgb(255, 255, 255)
+}
+
+.textos-header h2 {
+    font-size: 30px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+
+/* Estilos para el formulario de inicio de sesión */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0; /* Agrega espacio por encima y por debajo */
+}
+
+.login-form {
+    background-color: #000000;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgb(255, 253, 253);
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.login-form input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    background-color: #1877f2;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #166fe5;
+}
+
+.divider {
+    margin: 20px 0;
+    position: relative;
+}
+
+.divider span {
+    background-color: #000000;
+    padding: 0 10px;
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #ffffff;
+    z-index: 0;
+}
+
+.btn-secondary {
+    background-color: #42b72a;
+    color: #ffffff;
+    border: none;
+    margin-top: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #09ff00;
+}
+/*formulario centrado*/
+body {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+}
+.sidebar {
+    position: fixed; /* Las barras laterales se mantendrán fijas al hacer scroll */
+    top: 0;
+    height: 100%;
+    width: 15%; /* Ancho de las barras laterales */
+    overflow-y: absolute; 
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra las imágenes horizontalmente */
+    gap: 10px; /* Espacio entre las imágenes */
+}
+
+.left-sidebar {
+    left: 0;
+}
+
+.right-sidebar {
+    right: 0;
+}
+
+.sidebar img {
+    display: block; /* Evita espacio extra debajo de las imágenes */
+    max-width: 100%; /* Las imágenes no excederán el ancho de la barra lateral */
+    height: auto;
+    border-radius: 5px; /* Bordes redondeados opcionales */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Sombra suave opcional */
+}
+
+/* Ajusta el contenedor del formulario para que no se superponga con las barras laterales */
+.login-container {
+    padding: 50px;
+    width: 100%; /* El contenedor del formulario ocupa todo el ancho disponible dentro de 'main' */
+    display: flex;
+    justify-content: center; /* Centra el formulario dentro de su contenedor */
+    align-items: flex-start; /* Alinea verticalmente al inicio para dejar espacio a las barras */
+}
+
+.login-form {
+    max-width: 350px; /* Mantén el ancho máximo del formulario */
+    width: 100%;
+}
+
+/* Ajustes para el header si es fijo (depende de tu diseño en estilos4.css) */
+header {
+    width: 100%;
+    /* Otros estilos de tu header */
+    z-index: 10; /* Asegura que el header esté por encima de las barras laterales si es fijo */
+}
+
+
+
+/* Para que las barras laterales no cubran el footer */
+.sidebar {
+    height: calc(100vh - 0px); /* Ajusta la altura de las barras laterales */
+    top: 0px; /* Ajusta la posición para que no cubran el header */
+}
+
+/* Estilos para el pie de página */
+footer {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    position: relative; /* Agregado para que ocupe el ancho completo y se posicione debajo del resto */
+    left: 0;
+    bottom: 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* footer */
+
+footer {
+    background: rgb(0, 0, 0);
+    padding: 60px 0 30px 0;
+    margin: auto;
+    overflow: hidden;
+}
+
+.contenedor-footer {
+    display: flex;
+    width: 90%;
+    justify-content: space-evenly;
+    margin: auto;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgb(255, 254, 254);
+}
+
+.content-foo {
+    text-align: center;
+}
+
+.content-foo h4 {
+    color: #fff;
+    border-bottom: 3px solid #ff0000;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.content-foo p {
+    color: rgb(255, 255, 255);
+}
+
+.titulo-final {
+    text-align: center;
+    font-size: 24px;
+    margin: 20px 0 0 0;
+    color: #ffffff;
+}
+
+@media screen and (max-width:900px) {
+    header {
+        background-position: center;
+    }
+    .contenedor-sobre-nosotros {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .sobre-nosotros .contenido-textos {
+        width: 90%;
+    }
+    .imagen-about-us {
+        width: 90%;
+    }
+    /* Galeria */
+    .imagen-port {
+        width: 44%;
+    }
+    /* Clientes */
+    .cards {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .cards .card {
+        width: 90%;
+    }
+    .cards .card:first-child {
+        margin-bottom: 30px;
+    }
+    /* servicios */
+    .servicio-cont {
+        justify-content: center;
+        flex-direction: column;
+    }
+    .servicio-ind {
+        width: 100%;
+        text-align: center;
+    }
+    .servicio-ind:nth-child(1),
+    .servicio-ind:nth-child(2) {
+        margin-bottom: 60px;
+    }
+    .servicio-ind img {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:500px) {
+    nav {
+        text-align: center;
+        padding: 30px 0 0 0;
+    }
+    nav>a {
+        margin-right: 5px;
+    }
+    .textos-header h1 {
+        font-size: 35px;
+    }
+    .textos-header h2 {
+        font-size: 20px;
+    }
+    /* ABOUT US */
+    .imagen-about-us {
+        margin-bottom: 60px;
+        width: 99%;
+    }
+    .sobre-nosotros .contenido-textos {
+        width: 95%;
+    }
+    /* Galeria */
+    .imagen-port {
+        width: 95%;
+    }
+    /* Clients */
+    .cards .card {
+        height: 450px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cards .card img {
+        width: 90px;
+        height: 90px;
+    }
+    /* Footer */
+    .contenedor-footer {
+        flex-direction: column;
+        border: none;
+    }
+    .content-foo {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .content-foo h4 {
+        border: none;
+    }
+    .content-foo p {
+        color: #ccc;
+        border-bottom: 1px solid #f2f2f2;
+        padding-bottom: 20px;
+    }
+    .titulo-final {
+        font-size: 20px;
+    }
+}
